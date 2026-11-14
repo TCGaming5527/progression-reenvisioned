@@ -227,7 +227,7 @@ public class PREEnglishLangProvider extends FabricLanguageProvider {
 		translationBuilder.add("music.minecraft.game.creative.taswell", "Taswell");
 		translationBuilder.add("music.minecraft.game.creative.taswell.artist", "C418");
 
-		translationBuilder.add("enchantment." + ProgressionReEnvisioned.ID + ".lunge", "Lunge");
+		translationBuilder.add("enchantment." + ProgressionReEnvisioned.ID + ".lunge", "Propulsion");
 		translationBuilder.add("container." + ProgressionReEnvisioned.ID + ".induction_furnace.missing_template_tooltip", "Add Advanced Upgrade Template");
 		translationBuilder.add("container." + ProgressionReEnvisioned.ID + ".induction_furnace", "Induction Furnace");
 		translationBuilder.add("item." + ProgressionReEnvisioned.ID + ".basic_upgrade_template.new", "Basic Upgrade Template");
@@ -261,7 +261,7 @@ public class PREEnglishLangProvider extends FabricLanguageProvider {
 		translationBuilder.add("subtitles.item.transender.teleport_start", "Transender primed");
 		translationBuilder.add("subtitles.item.spear.use", "Spear engaged");
 		translationBuilder.add("subtitles.item.spear.jab", "Spear jabs");
-		translationBuilder.add("subtitles.item.spear.lunge", "Spear lunges");
+		translationBuilder.add("subtitles.item.spear.lunge", "Spear propels");
 		translationBuilder.add("subtitles.item.transender.charge", "Transender recharged");
 		translationBuilder.add("subtitles.block.recycler.insert", "Item inserted into recycler");
 		translationBuilder.add("subtitles.block.recycler.fail", "Recycler fails");
@@ -270,16 +270,14 @@ public class PREEnglishLangProvider extends FabricLanguageProvider {
 		translationBuilder.add("block." + ProgressionReEnvisioned.ID + ".recycler.speech.1", "This page serves as a simple guide on how to use the recycler");
 		translationBuilder.add("block." + ProgressionReEnvisioned.ID + ".recycler.speech.2",
 				"Step 1: Insert any material into the top to get something out when powered" +
-				"\\NOTE: It will only recycle specific items. See foot note 1");
+				"\\NOTE: It will only recycle specific items. See foot note one");
 		translationBuilder.add("block." + ProgressionReEnvisioned.ID + ".recycler.speech.3",
 				"Step 2: Power the Recycler with Redstone. Lever is preferred");
 		translationBuilder.add("block." + ProgressionReEnvisioned.ID + ".recycler.speech.4",
 				"Step 3: Gamble whatever trash you have to your hearts content and repeat as much as you'd like!" +
 				"\\(Results may vary. See foot note two)");
 		translationBuilder.add("block." + ProgressionReEnvisioned.ID + ".recycler.speech.5",
-				"Foot note 1: Rotten Flesh, Spider Eyes, String, Bones, Slime Balls, Armadillo scute, Ender Pearls, " +
-						"Blaze Rods, Blaze Powder, Poisonous Potatoes, Gunpowder, Dripstone, Sticks, Saplings, Resin, " +
-						"Resin Bricks, Nether Bricks, Bricks, and Disc Fragments");
+				"Foot note 1: *The original text has been scratched out* Figure it out yourself, you bum!");
 		translationBuilder.add("block." + ProgressionReEnvisioned.ID + ".recycler.speech.6",
 				"Foot note 2: ... This part of the page has been damaged beyond repair and scribbles cover whatever is left.");
 		//region Attributes
