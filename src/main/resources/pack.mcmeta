@@ -67,42 +67,6 @@
       },
       {
         "namespace": "minecraft",
-        "path": "recipe/diamond_sword.json"
-      },
-      {
-        "namespace": "minecraft",
-        "path": "recipe/diamond_pickaxe.json"
-      },
-      {
-        "namespace": "minecraft",
-        "path": "recipe/diamond_axe.json"
-      },
-      {
-        "namespace": "minecraft",
-        "path": "recipe/diamond_shovel.json"
-      },
-      {
-        "namespace": "minecraft",
-        "path": "recipe/diamond_hoe.json"
-      },
-      {
-        "namespace": "minecraft",
-        "path": "recipe/diamond_helmet.json"
-      },
-      {
-        "namespace": "minecraft",
-        "path": "recipe/diamond_leggings.json"
-      },
-      {
-        "namespace": "minecraft",
-        "path": "recipe/diamond_boots.json"
-      },
-      {
-        "namespace": "minecraft",
-        "path": "recipe/diamond_chestplate.json"
-      },
-      {
-        "namespace": "minecraft",
         "path": "recipe/ender_eye.json"
       },
       {
