@@ -268,6 +268,22 @@ public class PREVanillaRecipeProvider extends FabricRecipeProvider {
                                 vanillaRegistryKey("grindstone")
                         );
                 createShaped(
+                        RecipeCategory.BUILDING_BLOCKS,
+                        Items.ENCHANTING_TABLE
+                )
+                        .pattern(" O ")
+                        .pattern("PCP")
+                        .pattern("CCC")
+                        .input('C', Items.OBSIDIAN)
+                        .input('O', Items.BOOK)
+                        .input('P', Items.LAPIS_LAZULI)
+                        .criterion("has_lapis_lazuli", conditionsFromItem(Items.LAPIS_LAZULI))
+                        .criterion("has_obsidian", conditionsFromItem(Items.OBSIDIAN))
+                        .offerTo(
+                                this.exporter,
+                                vanillaRegistryKey("enchanting_table")
+                        );
+                createShaped(
                         RecipeCategory.COMBAT,
                         Items.LEATHER_HELMET
                 )

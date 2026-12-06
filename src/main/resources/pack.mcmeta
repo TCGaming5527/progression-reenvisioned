@@ -132,6 +132,10 @@
       {
         "namespace": "minecraft",
         "path": "recipe/turtle_helmet.json"
+      },
+      {
+        "namespace": "minecraft",
+        "path": "recipe/enchanting_table.json"
       }
     ]
   }
